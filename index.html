@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Corporate Design Help | PPT & Presentation Services</title>
+
+  <!-- Google Analytics (GA4 placeholder) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);} 
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+
+    function show(id){
+      document.querySelectorAll('section.toggle').forEach(s=>s.classList.remove('active'));
+      document.querySelectorAll('nav a').forEach(a=>a.classList.remove('active'));
+      const sec=document.getElementById(id);
+      if(sec){sec.classList.add('active');}
+      const link=[...document.querySelectorAll('nav a')].find(a=>a.getAttribute('onclick')?.includes(id));
+      if(link){link.classList.add('active');}
+      window.scrollTo({top:0,behavior:'smooth'});
+    }
+
+    window.addEventListener('DOMContentLoaded',()=>show('overview'));
+  </script>
+
+  <style>
+    body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:#f5f7fb;color:#0f172a;line-height:1.65}
+
+    nav{position:sticky;top:0;z-index:999;background:#020617;display:flex;align-items:center;justify-content:space-between;padding:14px 28px;box-shadow:0 8px 30px rgba(0,0,0,.25)}
+    .nav-left{font-weight:900;color:#fff;font-size:24px;letter-spacing:.6px;position:relative;line-height:1.1}
+    .nav-left::before{content:"";position:absolute;left:-12px;top:50%;transform:translateY(-50%);width:6px;height:32px;background:linear-gradient(180deg,#2563eb,#38bdf8);border-radius:6px}
+    .nav-left span{display:block;font-size:6px;font-weight:400;color:#94a3b8;letter-spacing:.2px;position:absolute;right:0;bottom:-10px}
+    .nav-right{display:flex;gap:26px;align-items:center}
+    nav a{color:#cbd5f5;text-decoration:none;font-weight:600;font-size:15px;padding:8px 16px;border-radius:999px;transition:.25s}
+    nav a:hover{color:#fff;background:rgba(255,255,255,.08)}
+    nav a.active{background:#2563eb;color:#fff}
+
+    header{background:radial-gradient(circle at top,#1e3a8a,#020617 70%);color:#fff;padding:110px 20px 100px;text-align:center}
+    header h1{font-size:44px;margin:0 0 18px;font-weight:800;letter-spacing:-.5px}
+    header p{max-width:860px;margin:auto;font-size:18px;opacity:.95}
+    .cta{margin-top:36px}
+
+    .btn{display:inline-block;padding:14px 30px;margin:6px;border-radius:999px;text-decoration:none;font-weight:700;letter-spacing:.2px;transition:.25s}
+    .btn-primary{background:#2563eb;color:#fff}
+    .btn-highlight{background:#f97316;color:#fff;box-shadow:0 10px 25px rgba(249,115,22,.45)}
+    .btn-highlight:hover{background:#ea580c;transform:translateY(-1px)}
+    .btn-primary:hover{background:#1d4ed8;transform:translateY(-1px)}
+    .btn-outline{border:2px solid rgba(255,255,255,.35);color:#fff}
+
+    section{padding:90px 20px;max-width:1200px;margin:auto}
+    h2{text-align:center;font-size:34px;margin-bottom:18px;font-weight:800}
+    section>p{text-align:center;max-width:900px;margin:0 auto 50px;color:#475569}
+
+    section.toggle{display:none}
+    section.toggle.active{display:block}
+
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:34px}
+    .card{background:#fff;border-radius:22px;padding:34px;box-shadow:0 18px 40px rgba(15,23,42,.08);transition:.25s;display:flex;flex-direction:column;justify-content:center;text-align:center}
+    
+    /* Services cards: top-aligned heading for better scanability */
+    #services .card{justify-content:flex-start}
+    #services .card h3{margin-top:0;margin-bottom:14px}
+    .card:hover{transform:translateY(-3px)}
+    .card h3{margin-top:0;font-size:20px}
+
+    .pricing{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:34px}
+    .price{font-size:34px;color:#2563eb;font-weight:800}
+
+    .contact-box{background:linear-gradient(180deg,#ffffff,#f1f5f9);border-radius:26px;padding:60px 40px;box-shadow:0 30px 60px rgba(15,23,42,.12);max-width:860px;margin:auto;text-align:center}
+
+    .contact-box input,.contact-box textarea{border:1px solid #cbd5e1;border-radius:14px;font-size:15px}
+
+    .pay-btn{background:#16a34a;color:#fff;padding:18px 40px;border-radius:999px;text-decoration:none;font-weight:800;display:inline-block}
+
+    footer{background:#020617;color:#9ca3af;text-align:center;padding:40px 18px;font-size:14px;position:relative}
+    .by-roshan{position:absolute;right:20px;bottom:10px;font-size:11px;color:#64748b}
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-left">Graphic Designer<span>by Roshan</span></div>
+  <div class="nav-right">
+    <a href="#" onclick="show('overview')">Overview</a>
+    <a href="#" onclick="show('why')">Why Me</a>
+    <a href="#" onclick="show('services')">Services</a>
+    <a href="#" onclick="show('portfolio')">Portfolio</a>
+    <a href="#" onclick="show('pricing')">Pricing</a>
+    <a href="#contact" class="btn btn-highlight">Start a Project</a>
+  </div>
+</nav>
+
+<header>
+  <h1>Agency‑Level PPT & Graphic Design Services</h1>
+  <p>High‑impact PowerPoint presentations, professional formatting, business charts and corporate decks — trusted by professionals and growing businesses.</p>
+  <div class="cta">
+    <a href="#contact" class="btn btn-primary">Get a Quote</a>
+    <a href="#" onclick="show('pricing')" class="btn btn-outline">View Pricing</a>
+  </div>
+</header>
+
+<section id="overview" class="toggle">
+  <h2>Quick Overview</h2>
+  <p>Proven delivery of corporate‑grade presentations with speed, precision, and strict adherence to client standards.</p>
+  <div class="grid">
+    <div class="card"><h3 style="font-size:36px;margin-bottom:6px">1,000+</h3><p>Professionally designed slides across industries.</p></div>
+    <div class="card"><h3 style="font-size:36px;margin-bottom:6px">500+</h3><p>Corporate and consulting decks delivered.</p></div>
+    <div class="card"><h3 style="font-size:36px;margin-bottom:6px">48 Hrs</h3><p>Priority turnaround available when timelines are tight.</p></div>
+  </div>
+</section>
+
+<section id="why" class="toggle">
+  <h2>Why Clients Work With Me</h2>
+  <p>Clients choose me for reliability, discretion, and the ability to transform raw content into polished business‑ready deliverables.</p>
+  <div class="grid">
+    <div class="card"><h3>Corporate Precision</h3><p>Every slide follows alignment, spacing, typography, and brand consistency standards.</p></div>
+    <div class="card"><h3>Fast & Predictable Delivery</h3><p>Clear timelines, proactive communication, and dependable turnaround.</p></div>
+    <div class="card"><h3>Data‑First Design</h3><p>Charts and visuals designed for clarity, not decoration.</p></div>
+    <div class="card"><h3>Confidential Handling</h3><p>Your files and business data remain secure and private.</p></div>
+  </div>
+</section>
+
+<section id="services" class="toggle">
+  <h2>Services</h2>
+  <p style="text-align:center;max-width:900px;margin:0 auto 40px">I provide document creation, formatting, and design services strictly based on client standards and provided content. My work focuses on clarity, consistency, and professional presentation quality.</p>
+  <div class="grid">
+    <div class="card"><h3>Basic Edits & Formatting</h3><p>Text cleanup, alignment fixes, font standardization, spacing correction, and overall document polishing.</p><a href="#contact" class="btn btn-primary">Start a Project</a></div>
+    <div class="card"><h3>Creative Slide Design</h3><p>Visually engaging slides using shapes, icons, infographics, and structured layouts for business storytelling.</p><a href="#contact" class="btn btn-primary">Start a Project</a></div>
+    <div class="card"><h3>Standard Re‑creation</h3><p>Exact re‑creation of PPT, Word, or Excel files including charts, tables, and layouts.</p><a href="#contact" class="btn btn-primary">Start a Project</a></div>
+    <div class="card"><h3>Template Conversion</h3><p>Conversion of presentations between different templates while maintaining content accuracy and design consistency.</p><a href="#contact" class="btn btn-primary">Start a Project</a></div>
+    <div class="card"><h3>Presentation Template Creation</h3><p>Creation of new, reusable presentation templates aligned with brand guidelines.</p><a href="#contact" class="btn btn-primary">Start a Project</a></div>
+    <div class="card"><h3>Data Entry & Retyping</h3><p>Accurate retyping of documents, data entry, and document clean‑up tasks.</p><a href="#contact" class="btn btn-primary">Start a Project</a></div>
+    <div class="card"><h3>Team Pages & Bio Slides</h3><p>Professional team introduction slides and executive bio layouts for corporate decks.</p><a href="#contact" class="btn btn-primary">Start a Project</a></div>
+    <div class="card"><h3>Logo Work</h3><p>Simple, clean logo design or refinement suitable for presentations and documents.</p><a href="#contact" class="btn btn-primary">Start a Project</a></div>
+  </div>
+</section>
+
+<section id="portfolio" class="toggle">
+  <h2>Portfolio Highlights</h2>
+  <p style="text-align:center;max-width:900px;margin:0 auto 40px">Selected examples showcasing document formatting, slide design, charts, and corporate presentation layouts.</p>
+  <div class="grid">
+    <div class="card">
+      <img src="https://via.placeholder.com/900x500?text=Corporate+PPT+Design" style="width:100%;border-radius:14px" />
+      <p style="text-align:center;font-weight:600;margin-top:12px">Corporate PPT Design & Formatting</p>
+      <p style="font-size:14px;color:#4b5563;text-align:center">Executive‑ready slides following brand guidelines, layout consistency, and clear hierarchy.</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/900x500?text=Charts+and+Data+Visualization" style="width:100%;border-radius:14px" />
+      <p style="text-align:center;font-weight:600;margin-top:12px">Charts & Data Visualization</p>
+      <p style="font-size:14px;color:#4b5563;text-align:center">Clean, accurate charts designed for reports, dashboards, and board‑level presentations.</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/900x500?text=Bio+Slides+and+Team+Pages" style="width:100%;border-radius:14px" />
+      <p style="text-align:center;font-weight:600;margin-top:12px">Bio Slides & Team Pages</p>
+      <p style="font-size:14px;color:#4b5563;text-align:center">Professional team introduction slides and leadership bio layouts for corporate decks.</p>
+    </div>
+  </div>
+</section>
+
+<section id="pricing" class="toggle">
+  <h2>Pricing</h2>
+  <p>Clear, transparent pricing based on effort, urgency, and engagement depth — designed to be fair for both short‑term and long‑term clients.</p>
+
+  <div class="pricing">
+    <div class="card">
+      <div class="price">₹3,000 / hour</div>
+      <p><strong>Standard Engagement.</strong> Best suited for one‑off or short‑term requirements such as presentation formatting, slide design, charts, template conversion, and document clean‑up with normal delivery timelines.</p>
+    </div>
+
+    <div class="card">
+      <div class="price">₹5,000 / hour</div>
+      <p><strong>Rush / Priority Engagement.</strong> Applicable when timelines are tight and immediate turnaround is required. This rate reflects priority allocation, extended availability, and schedule adjustments.</p>
+    </div>
+
+    <div class="card" style="border:2px solid #f97316">
+      <div class="price">₹2,000 / hour</div>
+      <p><strong>Long‑Term Partnership Rate.</strong> Available for clients committing to a minimum of <strong>70 hours per month</strong>. Ideal for consulting firms, corporate teams, and ongoing internal support where workflows are predictable and continuous.</p>
+      <p style="font-size:14px;color:#16a34a;font-weight:700;margin-top:10px">Best & ongoing collaboration</p>
+    </div>
+  </div>
+
+  <div style="max-width:760px;margin:40px auto 0;text-align:center;color:#475569;font-size:15px">
+    <strong>Which plan should I choose?</strong><br/>
+    Choose <strong>₹3,000/hr</strong> for ad‑hoc or occasional work, <strong>₹5,000/hr</strong> when deadlines are urgent, and <strong>₹2,000/hr</strong> if you need consistent monthly support and want the best long‑term value.
+  </div>
+
+  <div style="text-align:center;margin-top:34px">
+    <a class="pay-btn" href="upi://pay?pa=7678332286@kotak&pn=Graphic%20Design%20Help&cu=INR">Pay Now (UPI)</a>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Start a Project</h2>
+  <div class="contact-box">
+    <form action="mailto:roshankumar19052000@gmail.com" method="post" enctype="text/plain">
+      <input type="text" name="Name" placeholder="Your Name" required style="width:100%;padding:12px;margin:8px 0" />
+      <input type="email" name="Email" placeholder="Your Email" required style="width:100%;padding:12px;margin:8px 0" />
+      <input type="url" name="File Link" placeholder="Google Drive / Dropbox link (optional)" style="width:100%;padding:12px;margin:8px 0" />
+      <textarea name="Project Details" placeholder="Describe your requirement" rows="5" style="width:100%;padding:12px;margin:8px 0"></textarea>
+      <button type="submit" class="btn btn-primary">Submit Project</button>
+    </form>
+    
+  </div>
+</section>
+
+<footer>
+  © 2026 Graphic Designer — Corporate Design Help
+</footer>
+
+</body>
+</html>
